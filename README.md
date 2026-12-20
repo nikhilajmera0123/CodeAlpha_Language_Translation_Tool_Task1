@@ -153,21 +153,15 @@ http://localhost:8501
 
 ![Translation History](screenshots/translation_history.png)
 
-## Demo Video
 
-Add your demo video link here after recording the project walkthrough.
-
-```text
-Demo Video: Add your video link here
-```
 
 ## Author
 
-Name: Abdinasir Osman Warsame
+Name: Nikhil Ajmera
 
 Role: CodeAlpha Artificial Intelligence Intern
 
-GitHub: abdinasir600s-a11y
+GitHub: nikhilajmera0123
 
 ## CodeAlpha Acknowledgement
 
